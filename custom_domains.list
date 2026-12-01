@@ -1,14 +1,10 @@
 # === Google Infrastructure & Photos ===
-nftset=/photos.google.com/4#inet#fw4#vpn_domains
+nftset=/google.com/4#inet#fw4#vpn_domains
 nftset=/googleapis.com/4#inet#fw4#vpn_domains
 nftset=/googleusercontent.com/4#inet#fw4#vpn_domains
 nftset=/gstatic.com/4#inet#fw4#vpn_domains
 nftset=/ggpht.com/4#inet#fw4#vpn_domains
 nftset=/gvt1.com/4#inet#fw4#vpn_domains
-nftset=/clients.google.com/4#inet#fw4#vpn_domains
-nftset=/clients6.google.com/4#inet#fw4#vpn_domains
-nftset=/play.google.com/4#inet#fw4#vpn_domains
-nftset=/upload.video.google.com/4#inet#fw4#vpn_domains
 nftset=/googleadservices.com/4#inet#fw4#vpn_domains
 
 # === AI & Dev Services ===
@@ -18,12 +14,8 @@ nftset=/google.dev/4#inet#fw4#vpn_domains
 nftset=/deepmind.com/4#inet#fw4#vpn_domains
 nftset=/deepmind.google/4#inet#fw4#vpn_domains
 nftset=/gemini.google/4#inet#fw4#vpn_domains
-nftset=/gemini.google.com/4#inet#fw4#vpn_domains
 nftset=/notebooklm.google/4#inet#fw4#vpn_domains
 nftset=/generativeai.google/4#inet#fw4#vpn_domains
-nftset=/aistudio.google.com/4#inet#fw4#vpn_domains
-nftset=/bard.google.com/4#inet#fw4#vpn_domains
-nftset=/makersuite.google.com/4#inet#fw4#vpn_domains
 nftset=/antigravity.google/4#inet#fw4#vpn_domains
 nftset=/antigravity.corp.google/4#inet#fw4#vpn_domains
 

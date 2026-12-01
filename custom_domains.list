@@ -1,12 +1,24 @@
-# === Google Infrastructure & Photos ===
-nftset=/photos.google.com/4#inet#fw4#vpn_domains
+# === Google Infrastructure & Auth ===
+nftset=/accounts.google.com/4#inet#fw4#vpn_domains
+nftset=/myaccount.google.com/4#inet#fw4#vpn_domains
+nftset=/apis.google.com/4#inet#fw4#vpn_domains
+nftset=/ogs.google.com/4#inet#fw4#vpn_domains
+nftset=/clients.google.com/4#inet#fw4#vpn_domains
+nftset=/clients1.google.com/4#inet#fw4#vpn_domains
+nftset=/clients2.google.com/4#inet#fw4#vpn_domains
+nftset=/clients3.google.com/4#inet#fw4#vpn_domains
+nftset=/clients4.google.com/4#inet#fw4#vpn_domains
+nftset=/clients5.google.com/4#inet#fw4#vpn_domains
+nftset=/clients6.google.com/4#inet#fw4#vpn_domains
 nftset=/googleapis.com/4#inet#fw4#vpn_domains
 nftset=/googleusercontent.com/4#inet#fw4#vpn_domains
 nftset=/gstatic.com/4#inet#fw4#vpn_domains
 nftset=/ggpht.com/4#inet#fw4#vpn_domains
 nftset=/gvt1.com/4#inet#fw4#vpn_domains
-nftset=/clients.google.com/4#inet#fw4#vpn_domains
-nftset=/clients6.google.com/4#inet#fw4#vpn_domains
+nftset=/gvt2.com/4#inet#fw4#vpn_domains
+nftset=/1e100.net/4#inet#fw4#vpn_domains
+nftset=/withgoogle.com/4#inet#fw4#vpn_domains
+nftset=/photos.google.com/4#inet#fw4#vpn_domains
 nftset=/play.google.com/4#inet#fw4#vpn_domains
 nftset=/upload.video.google.com/4#inet#fw4#vpn_domains
 nftset=/googleadservices.com/4#inet#fw4#vpn_domains
@@ -14,31 +26,24 @@ nftset=/googleadservices.com/4#inet#fw4#vpn_domains
 # === AI & Dev Services ===
 nftset=/claude.ai/4#inet#fw4#vpn_domains
 nftset=/claude.com/4#inet#fw4#vpn_domains
+nftset=/anthropic.com/4#inet#fw4#vpn_domains
 nftset=/google.dev/4#inet#fw4#vpn_domains
+nftset=/developers.google.com/4#inet#fw4#vpn_domains
+nftset=/cloud.google.com/4#inet#fw4#vpn_domains
+nftset=/firebase.google.com/4#inet#fw4#vpn_domains
+nftset=/idx.google.com/4#inet#fw4#vpn_domains
+nftset=/idx.dev/4#inet#fw4#vpn_domains
+nftset=/jules.google/4#inet#fw4#vpn_domains
+nftset=/jules.google.com/4#inet#fw4#vpn_domains
 nftset=/deepmind.com/4#inet#fw4#vpn_domains
 nftset=/deepmind.google/4#inet#fw4#vpn_domains
 nftset=/gemini.google/4#inet#fw4#vpn_domains
 nftset=/gemini.google.com/4#inet#fw4#vpn_domains
 nftset=/notebooklm.google/4#inet#fw4#vpn_domains
+nftset=/notebooklm.google.com/4#inet#fw4#vpn_domains
 nftset=/generativeai.google/4#inet#fw4#vpn_domains
 nftset=/aistudio.google.com/4#inet#fw4#vpn_domains
 nftset=/bard.google.com/4#inet#fw4#vpn_domains
 nftset=/makersuite.google.com/4#inet#fw4#vpn_domains
 nftset=/antigravity.google/4#inet#fw4#vpn_domains
 nftset=/antigravity.corp.google/4#inet#fw4#vpn_domains
-
-# === Meta & WhatsApp ===
-nftset=/whatsapp.com/4#inet#fw4#vpn_domains
-nftset=/whatsapp.net/4#inet#fw4#vpn_domains
-nftset=/wa.me/4#inet#fw4#vpn_domains
-nftset=/facebook.com/4#inet#fw4#vpn_domains
-nftset=/fbcdn.net/4#inet#fw4#vpn_domains
-nftset=/meta.com/4#inet#fw4#vpn_domains
-
-# === Other Services ===
-nftset=/aws.amazon.com/4#inet#fw4#vpn_domains
-nftset=/github.com/4#inet#fw4#vpn_domains
-nftset=/paypal.com/4#inet#fw4#vpn_domains
-nftset=/rezka-ua.in/4#inet#fw4#vpn_domains
-nftset=/terraform.io/4#inet#fw4#vpn_domains
-nftset=/tuta.com/4#inet#fw4#vpn_domains
